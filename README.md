@@ -5,19 +5,19 @@ An interactive 2D radar and procedural helicopter sound synthesizer written in P
 
 How It Works
 
-• Sound Synthesis: Built on a pink noise generator (Paul Kellet's filter) amplitude-modulated to replicate rotor blade slaps, layered with low-frequency engine hum and forward-flight blade-vortex interaction (BVI) crackle.
+Sound Synthesis: Built on a pink noise generator (Paul Kellet's filter) amplitude-modulated to replicate rotor blade slaps, layered with low-frequency engine hum and forward-flight blade-vortex interaction (BVI) crackle.
 
-• Acoustic Physics:
+Acoustic Physics:
 
-	• Speed of sound (~343 m/s): At a 1 km distance, sound arrives with a realistic ~3-second delay.
+	 Speed of sound (~343 m/s): At a 1 km distance, sound arrives with a realistic ~3-second delay.
 	
-	• Doppler effect: Moving the helicopter dynamically shifts the delay buffer read pointer, naturally shifting pitch and rotor tempo.
+	 Doppler effect: Moving the helicopter dynamically shifts the delay buffer read pointer, naturally shifting pitch and rotor tempo.
 	
-	• Ground reflection (Lloyd's mirror effect): Calculates path differences between direct and ground-reflected sound waves, altering the timbre as altitude changes.
+	 Ground reflection (Lloyd's mirror effect): Calculates path differences between direct and ground-reflected sound waves, altering the timbre as altitude changes.
 	
-	• Atmospheric attenuation: High frequencies roll off over distance, leaving only a deep low-end rumble far away.
+	 Atmospheric attenuation: High frequencies roll off over distance, leaving only a deep low-end rumble far away.
 	
-	• Binaural 3D audio: Uses interaural time difference (ITD) and head-shadow filtering (best experienced with headphones).
+	 Binaural 3D audio: Uses interaural time difference (ITD) and head-shadow filtering (best experienced with headphones).
 
 Controls
 
